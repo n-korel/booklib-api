@@ -1,0 +1,7 @@
+{
+  "database-url-var": "DATABASE_URL",
+  "dir": "migrations",
+  "direction": "up",
+  "migrationsTable": "pgmigrations",
+  "schema": "public"
+}
